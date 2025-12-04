@@ -91,35 +91,7 @@ Follow these rules to ensure new UI elements automatically adapt to themes:
 - Update the theme toggle logic to apply the chosen theme class instead of only toggling `dark`.
 - Persist the selected theme name in `localStorage` and read it in the inline script.
 
-## Testing checklist
-
-- Start local dev server:
-
-```powershell
-npm run dev
-```
-
-- If Next reports a stale lock or port issue:
-
-```powershell
-Remove-Item -Path .next\dev\lock -Force
-npm run dev
-```
-
-- Manually verify:
-  - Toggle theme with the UI and inspect: Header, Footer, Event list, Event details, Modal/Sheet, Cards.
-  - Ensure no critical components still use `bg-white`, `text-gray-900`, or `border-gray-200` unless intended.
-  - Run accessibility / contrast checks on important pages.
-
 ## Where to change the default dark palette
 
 - Edit `src/app/globals.css` (the `.dark` block) to tune dark background, card, and muted colors.
 - For brand colors (McGill), update `src/lib/constants.ts` or `tailwind.config.ts` palette.
-
----
-
-If you want, I can:
-- Run a repo scan and create a PR replacing the top hardcoded utilities with semantic tokens, or
-- Add a short `THEMING.md` (this file) to the repo — already created.
-
-If you'd like the PR, tell me how many files to change (e.g., top 10).

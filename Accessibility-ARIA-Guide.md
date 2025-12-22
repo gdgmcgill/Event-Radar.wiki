@@ -1,5 +1,5 @@
 **Last Updated:** December 22, 2025  
-**Compliance Target:** WCAG 2.1 Level AA
+**Compliance Target:** WCAG 2.1 Level AA  
 **Author:** Thai Tran
 ---
 

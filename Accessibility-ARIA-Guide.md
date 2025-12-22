@@ -1,6 +1,6 @@
 **Last Updated:** December 22, 2025  
 **Compliance Target:** WCAG 2.1 Level AA
-**Author:** Thai Tran (I literally just learned about this, so please update as needed)
+**Author:** Thai Tran
 ---
 
 ## Menu

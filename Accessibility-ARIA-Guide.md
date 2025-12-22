@@ -1,13 +1,10 @@
-**Last Updated:** December 22, 2025  
 **Compliance Target:** WCAG 2.1 Level AA  
-**Author:** Thai Tran
 ---
 
 ## Menu
 
 - [Overview](#overview)
 - [ARIA Implementation](#aria-implementation)
-- [Quick Code Patterns](#quick-code-patterns)
 - [Testing Guide](#testing-guide)
 - [Developer Checklist](#developer-checklist)
 

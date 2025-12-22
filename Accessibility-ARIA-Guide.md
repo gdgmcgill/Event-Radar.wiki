@@ -8,7 +8,6 @@
 - [Overview](#overview)
 - [ARIA Implementation](#aria-implementation)
 - [Quick Code Patterns](#quick-code-patterns)
-- [Components Reference](#components-reference)
 - [Testing Guide](#testing-guide)
 - [Developer Checklist](#developer-checklist)
 
